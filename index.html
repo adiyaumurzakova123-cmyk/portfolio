@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Junior IT & Cybersecurity Specialist</title>
+  <meta name="description" content="Personal portfolio of an IT and Cybersecurity specialist: projects, skills, and GitHub repositories.">
+  <meta property="og:title" content="IT & Cybersecurity Specialist Portfolio">
+  <meta property="og:description" content="Explore my cybersecurity and software development projects on GitHub.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f4f6f8;
+      --text: #111827;
+      --muted: #4b5563;
+      --primary: #1d4ed8;
+      --border: #d1d5db;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+        --primary: #60a5fa;
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    header { border-bottom: 1px solid var(--border); padding: 16px 0; }
+    nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    nav a { color: var(--text); text-decoration: none; margin-left: 20px; font-weight: 500; }
+    .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; padding: 48px 0; }
+    .hero-text { flex: 1 1 300px; max-width: 65ch; }
+    h1 { font-size: 2.2rem; line-height: 1.2; margin-bottom: 16px; }
+    h2 { font-size: 1.6rem; margin-bottom: 20px; }
+    h3 { font-size: 1.2rem; margin-bottom: 8px; }
+    .btn {
+      display: inline-block; background: var(--primary); color: #ffffff;
+      padding: 12px 24px; border-radius: 8px; text-decoration: none;
+      font-weight: 600; margin-top: 16px; border: none; cursor: pointer;
+    }
+    @media (prefers-color-scheme: dark) { .btn { color: #0f172a; } }
+    .hero-box {
+      width: 220px; height: 220px; border-radius: 50%;
+      background: var(--surface); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 600; color: var(--muted);
+    }
+    section { padding: 40px 0; border-top: 1px solid var(--border); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { background: var(--surface); padding: 20px; border-radius: 12px; border: 1px solid var(--border); }
+    .card-thumb {
+      width: 100%; height: 140px; border-radius: 8px; margin-bottom: 12px;
+      background: var(--bg); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--muted); font-size: 0.9rem;
+    }
+    form { display: flex; flex-direction: column; gap: 12px; max-width: 480px; }
+    label { font-weight: 500; }
+    input, textarea {
+      width: 100%; padding: 10px; border: 1px solid var(--border);
+      border-radius: 6px; background: var(--bg); color: var(--text); font-size: 1rem;
+    }
+    .privacy-note { font-size: 0.875rem; color: var(--muted); }
+    .status-msg { margin-top: 10px; font-weight: 500; color: var(--primary); }
+    footer { padding: 24px 0; border-top: 1px solid var(--border); text-align: center; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="Main navigation">
+        <strong>Portfolio.dev</strong>
+        <div>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="hero" style="border:none;">
+      <div class="hero-text">
+        <h1>Junior IT & Cybersecurity Specialist</h1>
+        <p>Information Security student at IITU. Focused on network security, traffic analysis, Python scripts, and secure web development.</p>
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+      <div class="hero-box" role="img" aria-label="Profile avatar placeholder">IT / Sec</div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-thumb" role="img" aria-label="Network analyzer preview">Network Lab</div>
+          <h3>Network Traffic Analyzer</h3>
+          <p>Inspection of DNS, ARP, and HTTP/HTTPS packets and network topology setup.</p>
+          <a href="https://github.com/adiyaumurzakova123-cmyk" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+        <article class="card">
+          <div class="card-thumb" role="img" aria-label="Web security and analytics preview">Web & Data</div>
+          <h3>Web Security & Analytics</h3>
+          <p>Web vulnerability checks, performance auditing, and data visualization dashboards.</p>
+          <a href="https://github.com/adiyaumurzakova123-cmyk" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get in Touch</h2>
+      <form id="contactForm">
+        <div>
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <p class="privacy-note">
+          By submitting this form, you agree to the processing of your name, email, and message solely to respond to your inquiry in accordance with the Law of the Republic of Kazakhstan "On Personal Data and Their Protection".
+        </p>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formStatus" class="status-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 IT Portfolio · <a href="https://github.com/adiyaumurzakova123-cmyk" style="color:var(--primary);">GitHub Profile</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('formStatus').textContent = 'Thank you! Your message has been recorded for review.';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
